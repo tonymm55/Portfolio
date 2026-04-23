@@ -1,92 +1,225 @@
 <!DOCTYPE html>
 <html>
 <head> 
+<script src="https://kit.fontawesome.com/d3f30b0543.js" crossorigin="anonymous"></script>
+<style>
+    img {
+        max-width:100%;
+        height:auto
+    }
+</style>
     <title> Anthony Moran </title>
     <link rel="stylesheet" type="text/css" href="pages/styles.css">
 </head>
+<br />
 <body>
-<!--<style>
-    h1 {
-        color: red;
-    }
-
-</style>-->
 <header>
-    <nav> 
-        <a href="./pages/contact.html" target="_blank">Contact Me</a> |
-        <a href="./pages/projects.html"target="_blank">Projects</a> |
-    </nav>
-   <!-- <h1 style= "color: red;">Anthony Moran</h1>-->
-    <h1>Anthony M. Moran</h1>
+    <div class="navigation">
+        <a class="navigation" href="./index.html" target="_blank">Home</a>
+        <!-- <a href="./index.html" target="_blank">About Me</a> -->
+        <a class="navigation" href="#about-me">About Me</a>
+        <!-- <a href="./pages/projects.html" target="_blank">Projects</a> -->
+        <a class="navigation" href="#projects">Projects</a>
+        <!-- <a href="./pages/contact.html" target="_blank">Contact Me</a>   -->
+        <a class="navigation" href="#contact-me">Contact Me</a>     
+    </div>
+<br />
+<h1>Anthony Moran</h1>
+<br />
 </header>
-    <h2> The 'better late than never' Junior Software Developer! </h2>
+<h2>[Not So] Junior Software Developer</h2> 
     <br />
-
     <figure>
-        <img src="./images/Moran.jpeg" alt="Photograph of Anthony Moran & daughter Kyanna">
-        <br />
-        <figcaption>
-            Dad & Daughter on Holiday.
+        <img src="./images/YoungAnthony.jpeg" alt="Photograph of young Anthony" width="600" height="600"> 
+        <br/>
+        <figcaption class="figcaption">
+            Younger Me
         </figcaption>
-    </figure>
-        
+    </figure>   
+    <br />
 </header>
-
 <main>
     <br /> 
-    <hr />
-
-    <h3 class="test-class">About Me </h3>
-    
-    <p>My name is Anthony Moran, an experienced Chartered Engineer, and Business Development Director from Manchester.</p>
-    <p>I've had an interest in code for many years, maybe from my engineering background/career. I've always wanted to learn, and find out if it was the right fit for me.</p>
-    
+    <!-- <hr /> -->
+<section  id="about-me">
+    <header>
+        <h3 class="header-bars"> About Me </h3>
+        <br />
+        <p>An experienced Chartered Mechanical Engineer, and Business Development Director from Manchester. I currently work in Robotics & Automation.</p>
+        <br />
+        <p>I have a curious interest in software/coding, possibly from my engineering background and career. Hopefully I can learn enough with Manchester Codes to start a new career in software development.</p>
+    </header>   
+    <br />
     <br />
     <figure>
-        <img src="./images/Cycling.jpeg" alt="Anthony Moran Cycling">
-        <br />
-        <figcaption>
-            Cycling in a local Time Trial race with other middle aged men in Lycra!
+        <img src="./images/Me&KyannaB&W.jpeg" alt="Photograph of Anthony & Kyanna" width="1500" height="100"> 
+        <br/>
+        <figcaption class="figcaption">
+            Dad & Daughter
         </figcaption>
-    </figure>
+        <br />
+    </figure>   
+    <br />
+    <br />
+    <h3 class="header-bars">Qualities </h3>
+        
+            <ul>
+                <li>* Determined Problem Solver *</li>
+                <li>* Committed & Loyal *</li>
+                <li>* Curious & Continuous Learner *</li>
+                <li>* Sociable & Easy Going *</li>
+            </ul>
+            <br />
+            <br />
+            <br />
+    <h3 class="header-bars">Hobbies & Interests</h3>
+        <ul class="hobbies-list">
+            <li><i class="fa-solid fa-bicycle"> </i>
+            <li>Cycling </li> 
+            <li><i class="fa-solid fa-car-side"></i> 
+            <li>Cars </li>
+            <li><i class="fa-solid fa-person-walking"></i> 
+            <li>Hiking </li>
+        </ul>
+    </div>
     <br />
     <figure>
-        <img src="./images/Hiking.jpeg" alt="Anthony Moran Hiking">
+        <img src="./images/CyclingB&W.jpeg" alt="Anthony Moran Cycling" width="1600" height="300">
+        <!-- <i class="fa-duotone fa-bicycle" style="font-size:2em;"></i> -->
         <br />
-        <figcaption>
-            Hiking with my wife, Lisa in the Peaks somewhere!
+        <figcaption class="figcaption">
+            Cycling in a race with other middle aged men in Lycra!
         </figcaption>
     </figure>
+    <figure>
+        <img src="./images/Maranello.jpeg" alt="Anthony in Maranello" width="1600" height="300">
+        <br />
+        <figcaption class="figcaption">
+            Visiting the Ferrari Museum in Maranello
+        </figcaption>
+    </figure>
+    <figure>
+        <img src="./images/Me&LisaB&W.jpeg" alt="Anthony Moran Hiking" width="1600" height="300">
+        <br />
+        <figcaption class="figcaption">
+            Hiking with my wife, Lisa in the Peaks
+        </figcaption>
+    </figure>
+</section>
+<section  id="projects">
+        <h3 class="header-bars">Projects</h3>
+        <br />
+        <!-- <h2> Projects </h2> -->
+        <div class="project-grid-layout">
+            <div class="project-name">Project Name</div>
+            <div class="project-image">Project Image</div>
+            <div class="project-description">Project Description</div>
+            <div class="project-nameA">Project Name A</div>
+            <div class="project-imageA">Project Image A</div>
+            <div class="project-descriptionA">Project Description A</div>
+            <div class="project-nameB">Project Name B</div>
+            <div class="project-imageB">Project Image B</div>
+            <div class="project-descriptionB">Project Description B</div>
+            <div class="project-nameC">Project Name C</div>
+            <div class="project-imageC">Project Image C</div>
+            <div class="project-descriptionC">Project Description C</div>
+        </div>
+        <!-- <table>
+        <tr>
+            <th>Project Name</th>
+            <th>Project Image</th>
+            <th>Project Description</th>
+        </tr>
+        <tr>
+            <td>Name A</td>
+            <td>Image A</td>
+            <td>Description A</td>
+        </tr>
+        <tr>
+            <td>Name B</td>
+            <td>Image B</td>
+            <td>Description B</td>
+        </tr>
+        <tr>
+            <td>Name C</td>
+            <td>Image C</td>
+            <td>Description C</td>
+        </tr>
+        <tr>
+        </table> -->
+    <br /> 
+
+    <!-- <label for="name">Name:
+        <input id="name" type="text" name="name">
+    </label>
+    <br />
+    <br />
+    <label for="age">Age:
+        <input id="age" type="text" name="age">
+    </label> -->
+    <br />
+    <br />
+    <br />
+
+<section id="contact-me">
+    </header>
+    <h3 class="header-bars"> Contact Me</h3>
+        <!-- <h2> To be confirmed - XXX </h2> -->
+            <p> Please contact me to discuss job opportunities:</p>
+            <br />
+            <p> Tel: 07739 476 395</p>
+            <br />
+            <p> Email: tmmoran@hotmail.co.uk</p>
+    </header>
+</section>
+<form>
+
+    <!--<textarea name="Contact Details" placeholder="Please Enter Your Contact Details…."></textarea>-->
 
     <br />
-    <hr />
-<h3 class="test-class">Qualities </h3>
-<ol>
-    <li> Tall</li>
-    <li> Dark</li>
-    <li> Handsome </li>
-    <li> Liar </li>
-</ol>
-
+  
+<fieldset>
+    <legend>Personal Details</legend>
+    <label for="firstname">First name</label>
+    <input id="firstname" type="text">
     <br />
-    <hr />
-<h3 class="test-class">Hobbies & Interests</h3>
-<ul>
-    <li> Cycling </li>
-    <li> Cars </li>
-    <li> Travel </li>
-    <li> Reading </li>
-    <li> Hiking</li>
-    <li> Films/TV </li>
-</ul>
+    <br />
+    <label for="lastname">Last name</label>
+    <input id="lastname" type="text">
+    <br />
+    <br />
+    <label for="Email">Email Address</label>
+    <input id="email" type="email">
+</fieldset>
+    <br />
+<fieldset>
+        <legend>Reason for Contact</legend>
+        <input type="checkbox" name="Contact Reason" value="Need Project Partner"> Job Opportunity
+        <input type="checkbox" name="Contact Reason" value="Coding Assistance"> Freelance Work
+        <input type="checkbox" name="Contact Reason" value="Moral Support"> Arrange Interview
+        <input type="checkbox" name="Contact Reason" value="Motivational Help"> Other
+</fieldset>
+    <br />
+<fieldset>
+    <legend>Further Details</legend>
 
+    <!--<label for="notes">"Commented out"</label>-->
+<textarea id="notes"></textarea>
+</fieldset>
+<br />
+<br />
+<h3 class="header-bars">Socials </h3>
+<br />
+<div class ="socials">
+    <a href="https://www.linkedin.com/in/anthonymmoran/" target="_blank"><img src="./images/linkedin.png" alt="LinkedIn" style="width:50px;height:50px;"></a>
+    <a href="https://twitter.com/V4Value/" target="_blank"><img src="./images/twitter.png" alt="Twitter" style="width:50px;height:50px;"></a>  
+</div>
 </main>
     <br />
-    <hr />
-    <footer>
-        <div id="footers">
-    <p>2022, Anthony Moran</p>
-        </div>
-    </footer>
+    <br />
+<div>
+    <div id="footers"> 2022 | Anthony Moran </div> 
+<div>       
+</footer>
 </body>
 </html>

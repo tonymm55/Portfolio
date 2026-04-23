@@ -1,45 +1,236 @@
+@import url('https://fonts.googleapis.com/css2?family=Rock+Salt&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Special+Elite&display=swap');
+* {
+    margin: 1px;
+    background-color: #B6C2D9;
+    text-decoration:none;
+  }
+body {
+    /* font-family: Arial, Helvetica, sans-serif; */
+    font-family: 'Special Elite', cursive;
+    /* font-family:'Rock Salt', cursive; */
+}
 h1 {  
-    color: red;  
+    color: #272932; 
+    display: flex; 
+    font-size: 5em;
+    justify-content: center;
+    height: 0.5em;
+    margin-top: 2vh;
+    margin-bottom: 6vh;
 }
 h2 {
-    color:hotpink;
+    color:#4D7EA8;
+    font-size: 2em;
+    display: flex;
+    justify-content: center;
 }
-.test-class {
-    color: blue;
+/* h3 {
+    margin-bottom:20px;
+    color: #B6C2D9;
+} */
+.header-bars {
+    display: flex;
+    justify-content: center;
+    color: white;
+    background-color: black;
+    padding: 0.6em;
+    margin-bottom: 1.2em;
+    font-size: 2.5em;
 }
-#footer { 
-    background-color:black;
-    color: green;
-    padding: 10px;
+#footers { 
+    color: white;
+    padding: .5em;
+    background-color: #4d7ea8;
+    font: 0.8em sans-serif;
 }
-li::marker {
-    content: '>> ';
-    font-size: 1.2em;
+/* li::marker {
+    content: '     >> ';
+    color: solid green;
+    font-size: 1.4em; */
+/* } */
+
+/* ul { 
+    color: solid green; can i change the color of a list?
+} */
+ul li {
+    color: d272932;
+    margin: 5px;
+    font-size: 2.0em;
+    margin-left: 0em;
+    display: flex;
+    justify-content: center;
+    padding: .5em;
 }
 
 p {
+    font-size: 1.5em;
     position: relative;
+    margin: 5px;
  }
  /* the above code is to do with positioning, and allows us to use the z-index property below, we will get to positioning a bit later on */  
  
- p::after {
+/* p::after {
     content: "";
-    background-color: palegoldenrod;
+    background-color: yellowgreen;
     height: 20px;
-    width: 50%;
+    width: 100%;
     position: absolute;
-    left: 20px;
-    z-index: -1;
- }
- p::first-letter {
+    left: 00px;
+    z-index: -1; 
+  } */
+/* p::first-letter {
     color: blue;
- }
+ } */
 
-p::first-line {
-   color: red;
+/* p::first-line {
+    color: red;
+} */
+/* #about-me {
+    color: #B6C2D9;
+    background-color: #272932;
+    text-decoration: none;
+    font-size: 2em;
+} */
+.navigation {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 0.5em;
+    font-size: 1.7em;
+    background-color: #272932;
 }
-/* <a> elements with an href matching "https://example.org" */
-a[target="_blank"]
-{
-  color: aquamarine;
+    
+a.navigation {
+    color: white;
+    background-color: #272932;
+}
+
+figure {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+  }
+
+.figcaption {
+    color:#4D7EA8;
+    font-size: 2em;
+    margin-bottom: 2em;
+  }
+
+
+/* grid container */
+.project-grid-layout {
+    background-color: #9e90a2;
+    display: grid;
+    padding: 5px;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr 1fr;
+    grid-gap: 1px;
+    align-items: stretch center;
+    /* min-height: 1vh; */
+  }
+/* grid items */
+.project-grid-layout .project-name {
+    grid-column: 1 / 2;
+    grid-row: 1 / 2;
+    background-color: #9e90a2;
+    font-size: 1.6em;
+    padding: .5em;
+    place-self: center;
+  }
+.project-grid-layout .project-image {
+    grid-column: 2 / 3;
+    grid-row: 1 / 2;
+    background-color: #9e90a2;
+    font-size: 1.6em;
+    padding: .5em;
+    place-self: center;
+    }
+.project-grid-layout .project-description {
+    grid-column: 3 / 4;
+    grid-row: 1 / 2;
+    background-color: #9e90a2;
+    font-size: 1.6em;
+    padding: .5em;
+    place-self: center;
+  }
+.project-grid-layout .project-nameA {
+    grid-column: 1 / 2;
+    grid-row: 2 / 3;
+    font-size: 1.3em;
+    align-self: center;
+    background-color: lightgrey;
+    padding:.7em
+}
+.project-grid-layout .project-imageA {
+    grid-column: 2 / 3;
+    grid-row: 2 / 3;
+    font-size: 1.3em;
+    align-self: center;
+    background-color: lightgrey;
+    padding: .7em;
+}
+.project-grid-layout .project-descriptionA {
+    grid-column: 3 / 4;
+    grid-row: 2 / 3;
+    font-size: 1.3em;
+    align-self: center;
+    background-color: lightgrey;
+    padding: .7em;
+}
+.project-grid-layout .project-nameB {
+    grid-column: 1 / 2;
+    grid-row: 3 / 4;
+    font-size: 1.3em;
+    align-self: center;
+    background-color: lightgrey;
+    padding: .7em;
+}
+.project-grid-layout .project-imageB {
+    grid-column: 2 / 3;
+    grid-row: 3 / 4;
+    font-size: 1.3em;
+    align-self: center;
+    background-color: lightgrey;
+    padding: .7em;
+}
+.project-grid-layout .project-descriptionB {
+    grid-column: 3 / 4;
+    grid-row: 3 / 4;
+    font-size: 1.3em;
+    align-self: center;
+    background-color: lightgrey;
+    padding: 0.7em;
+}
+.project-grid-layout .project-nameC {
+    grid-column: 1 / 2;
+    grid-row: 4 / 5;
+    font-size: 1.3em;
+    align-self: center;
+    background-color: lightgrey;
+    padding: .7em;
+}
+.project-grid-layout .project-imageC {
+    grid-column: 2 / 3;
+    grid-row: 4 / 5;
+    font-size: 1.3em;
+    align-self: center;
+    background-color: lightgrey;
+    padding: .7em;
+}
+.project-grid-layout .project-descriptionC {
+    grid-column: 3 / 4;
+    grid-row: 4 / 5;
+    font-size: 1.3em;
+    align-self: center;
+    background-color: lightgrey;
+    padding: .7em;
+}
+.socials {
+    display: flex;
+    text-decoration: none;
+    justify-content: center;
+    text-decoration: none;
 }
